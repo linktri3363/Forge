@@ -103,7 +103,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLM Card", id = 9284, qty = 15},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -234,7 +235,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLM Card", id = 9284, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -365,7 +367,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLM Card", id = 9284, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -496,7 +499,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLM Card", id = 9284, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -627,7 +631,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLM Card", id = 9284, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -2205,7 +2210,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLU Card", id = 9296, qty = 15},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -2336,7 +2342,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLU Card", id = 9296, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -2467,7 +2474,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLU Card", id = 9296, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -2598,7 +2606,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLU Card", id = 9296, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -2729,7 +2738,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BLU Card", id = 9296, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -4307,7 +4317,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BRD Card", id = 9290, qty = 15},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -4438,7 +4449,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BRD Card", id = 9290, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -4569,7 +4581,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BRD Card", id = 9290, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -4700,7 +4713,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BRD Card", id = 9290, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -4831,7 +4845,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BRD Card", id = 9290, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -6409,7 +6424,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BST Card", id = 9289, qty = 15},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -6540,7 +6556,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BST Card", id = 9289, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -6671,7 +6688,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BST Card", id = 9289, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -6802,7 +6820,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BST Card", id = 9289, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -6933,7 +6952,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. BST Card", id = 9289, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -8511,7 +8531,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. COR Card", id = 9297, qty = 15},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -8642,7 +8663,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. COR Card", id = 9297, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -8773,7 +8795,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. COR Card", id = 9297, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -8904,7 +8927,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. COR Card", id = 9297, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -9035,7 +9059,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. COR Card", id = 9297, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -10613,7 +10638,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DNC Card", id = 9299, qty = 15},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -10744,7 +10770,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DNC Card", id = 9299, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -10875,7 +10902,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DNC Card", id = 9299, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -11006,7 +11034,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DNC Card", id = 9299, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -11137,7 +11166,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DNC Card", id = 9299, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -12715,7 +12745,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRG Card", id = 9294, qty = 15},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -12846,7 +12877,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRG Card", id = 9294, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -12977,7 +13009,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRG Card", id = 9294, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -13108,7 +13141,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRG Card", id = 9294, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -13239,7 +13273,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRG Card", id = 9294, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -14817,7 +14852,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRK Card", id = 9288, qty = 15},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -14948,7 +14984,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRK Card", id = 9288, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -15079,7 +15116,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRK Card", id = 9288, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -15210,7 +15248,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRK Card", id = 9288, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -15341,7 +15380,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. DRK Card", id = 9288, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -16871,7 +16911,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. GEO Card", id = 9301, qty = 15},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -16954,7 +16995,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. GEO Card", id = 9301, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -17037,7 +17079,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. GEO Card", id = 9301, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -17120,7 +17163,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. GEO Card", id = 9301, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -17203,7 +17247,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. GEO Card", id = 9301, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -18051,7 +18096,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. MNK Card", id = 9282, qty = 15},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -18182,7 +18228,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. MNK Card", id = 9282, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -18313,7 +18360,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. MNK Card", id = 9282, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -18444,7 +18492,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. MNK Card", id = 9282, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -18575,7 +18624,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. MNK Card", id = 9282, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -20153,7 +20203,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. NIN Card", id = 9293, qty = 15},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -20284,7 +20335,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. NIN Card", id = 9293, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -20415,7 +20467,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. NIN Card", id = 9293, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -20546,7 +20599,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. NIN Card", id = 9293, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -20677,7 +20731,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. NIN Card", id = 9293, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -22255,7 +22310,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PLD Card", id = 9287, qty = 15},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -22386,7 +22442,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PLD Card", id = 9287, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -22517,7 +22574,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PLD Card", id = 9287, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -22648,7 +22706,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PLD Card", id = 9287, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -22779,7 +22838,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PLD Card", id = 9287, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -24357,7 +24417,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PUP Card", id = 9298, qty = 15},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -24488,7 +24549,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PUP Card", id = 9298, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -24619,7 +24681,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PUP Card", id = 9298, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -24750,7 +24813,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PUP Card", id = 9298, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -24881,7 +24945,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. PUP Card", id = 9298, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -26459,7 +26524,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RDM Card", id = 9285, qty = 15},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -26590,7 +26656,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RDM Card", id = 9285, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -26721,7 +26788,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RDM Card", id = 9285, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -26852,7 +26920,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RDM Card", id = 9285, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -26983,7 +27052,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RDM Card", id = 9285, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -28561,7 +28631,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RNG Card", id = 9291, qty = 15},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -28692,7 +28763,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RNG Card", id = 9291, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -28823,7 +28895,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RNG Card", id = 9291, qty = 9},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -28954,7 +29027,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RNG Card", id = 9291, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -29085,7 +29159,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RNG Card", id = 9291, qty = 12},
 										{name = "Kyou's Scale", id = 9306, qty = 1},
@@ -30615,7 +30690,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RUN Card", id = 9302, qty = 15},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -30698,7 +30774,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RUN Card", id = 9302, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -30781,7 +30858,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RUN Card", id = 9302, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -30864,7 +30942,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RUN Card", id = 9302, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -30947,7 +31026,8 @@ return {
 									to = 4,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. RUN Card", id = 9302, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -31795,7 +31875,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SAM Card", id = 9292, qty = 15},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -31926,7 +32007,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SAM Card", id = 9292, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -32057,7 +32139,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SAM Card", id = 9292, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -32188,7 +32271,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SAM Card", id = 9292, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -32319,7 +32403,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SAM Card", id = 9292, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -33897,7 +33982,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SCH Card", id = 9300, qty = 15},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -34028,7 +34114,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SCH Card", id = 9300, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -34159,7 +34246,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SCH Card", id = 9300, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -34290,7 +34378,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SCH Card", id = 9300, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -34421,7 +34510,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SCH Card", id = 9300, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -35999,7 +36089,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SMN Card", id = 9295, qty = 15},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -36130,7 +36221,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SMN Card", id = 9295, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -36261,7 +36353,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SMN Card", id = 9295, qty = 9},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -36392,7 +36485,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SMN Card", id = 9295, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -36523,7 +36617,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. SMN Card", id = 9295, qty = 12},
 										{name = "Fu's Scale", id = 9307, qty = 1},
@@ -38101,7 +38196,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. THF Card", id = 9286, qty = 15},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -38232,7 +38328,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. THF Card", id = 9286, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -38363,7 +38460,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. THF Card", id = 9286, qty = 9},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -38494,7 +38592,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. THF Card", id = 9286, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -38625,7 +38724,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. THF Card", id = 9286, qty = 12},
 										{name = "Gin's Scale", id = 9304, qty = 1},
@@ -40203,7 +40303,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WAR Card", id = 9281, qty = 15},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -40334,7 +40435,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WAR Card", id = 9281, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -40465,7 +40567,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WAR Card", id = 9281, qty = 9},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -40596,7 +40699,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WAR Card", id = 9281, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -40727,7 +40831,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WAR Card", id = 9281, qty = 12},
 										{name = "Kin's Scale", id = 9303, qty = 1},
@@ -42305,7 +42410,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WHM Card", id = 9283, qty = 15},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -42436,7 +42542,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WHM Card", id = 9283, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -42567,7 +42674,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WHM Card", id = 9283, qty = 9},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -42698,7 +42806,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WHM Card", id = 9283, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},
@@ -42829,7 +42938,8 @@ return {
 									to = 6,
 									npc = "Coelestrox",
 									where = "Reisenjima",
-									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.",
+									prereq = "Distorted Fragment key item needed.",
+									note = "Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).",
 									mats = {
 										{name = "P. WHM Card", id = 9283, qty = 12},
 										{name = "Kei's Scale", id = 9305, qty = 1},

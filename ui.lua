@@ -187,6 +187,7 @@ local function lines_next(s)
 	end
 	L[#L + 1] = WHITE .. 'Next: ' .. GOLD .. tier_title(s.target)
 	L[#L + 1] = WHITE .. 'Trade to: ' .. s.next.npc .. DIM .. ', ' .. (s.next.where or '')
+	if s.next.prereq then L[#L + 1] = GOLD .. 'Prerequisite: ' .. WHITE .. s.next.prereq end
 	if #s.next.mats == 0 then L[#L + 1] = DIM .. '  (no items needed)' end
 	for _, e in ipairs(s.mats) do L[#L + 1] = mat_line(e.m, e.st) end
 	if s.next.note then L[#L + 1] = DIM .. 'Note: ' .. s.next.note end

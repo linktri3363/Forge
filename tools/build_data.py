@@ -88,10 +88,12 @@ def tier(name, label, obtain=None):
         t['obtain'] = obtain
     return t
 
-def up(to, npc, where, mats=(), note=None, currency=None):
+def up(to, npc, where, mats=(), note=None, currency=None, prereq=None):
     u = {'to': to, 'npc': npc, 'where': where, 'mats': list(mats)}
     if note:
         u['note'] = note
+    if prereq:
+        u['prereq'] = prereq
     if currency:
         u['mats'].append(currency)
     return u
@@ -184,7 +186,8 @@ def main(dump_path, items_path, out_path):
             day2 = [mat(a, b) for a, b in AF3_DAY2[i]]
             t2['ups'].append(up(base_index + 3, 'Coelestrox', 'Reisenjima',
                 [mat(p3['af required item 1'], AF3_CARDS[i]), mat(p3['af job ingredient 1'])] + day2,
-                note='Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads). Needs a Glassy mid-boss or Distorted fragment.',
+                note='Day 1: piece + cards + scale (200 beads). Day 2: the rest (300 beads).',
+                prereq='Distorted Fragment key item needed.',
                 currency={'name': 'Beads', 'qty': 500, 'currency': True}))
             t3 = tier(name109 + ' +3', '+3')
             p4 = [x for x in af4[j] if x['slot'] == SLOT_TITLE[i]][0]
@@ -399,7 +402,7 @@ def to_lua(v, ind):
     pad = '\t' * ind
     if isinstance(v, dict):
         keys = list(v.keys())
-        order = ['name', 'id', 'qty', 'currency', 'label', 'to', 'npc', 'where', 'obtain', 'note', 'mats', 'ups']
+        order = ['name', 'id', 'qty', 'currency', 'label', 'to', 'npc', 'where', 'obtain', 'prereq', 'note', 'mats', 'ups']
         keys.sort(key=lambda k: (order.index(k) if k in order else 50, str(k)))
         simple = all(not isinstance(v[k], (dict, list)) for k in keys)
         parts = []
