@@ -21,13 +21,13 @@ local LABEL_W = 46
 local CELL_H = 34
 local COL_W = math.floor((W - 2 * PAD - LABEL_W - 2 * GAP) / 3)
 local Y_DETAIL = Y_GRID + 5 * (CELL_H + GAP)
-local LINE_H = 15
-local DETAIL_LINES = 15
+local LINE_H = 17
+local DETAIL_LINES = 14
 local DETAIL_H = DETAIL_LINES * LINE_H + 10
 local Y_BTNS = Y_DETAIL + DETAIL_H + GAP
 local Y_HELP = Y_BTNS + ROW_H + GAP
-local HELP_H = 50
-local WRAP = 98
+local HELP_H = 54
+local WRAP = 92
 
 local C = {
 	window = {225, 16, 20, 28},
@@ -39,6 +39,7 @@ local C = {
 	ready  = {255, 36, 92, 52},
 	maxed  = {255, 96, 78, 30},
 	focus  = {255, 62, 82, 112},
+	select = {255, 255, 215, 120},
 	detail = {235, 22, 27, 38},
 	help   = {230, 26, 32, 44},
 }
@@ -132,6 +133,23 @@ local function places(list, limit)
 	return table.concat(parts, ', ')
 end
 
+-- Other characters: "Craftingseller: Inventory x7, Satchel x9; Mule2: Safe"
+local function places_by_char(list, limit)
+	local order, by = {}, {}
+	for _, e in ipairs(list or {}) do
+		local who, bag = e.place:match('^(.-): (.+)$')
+		who, bag = who or '?', bag or e.place
+		if not by[who] then by[who] = {}; order[#order + 1] = who end
+		by[who][#by[who] + 1] = bag .. (e.n > 1 and (' x' .. e.n) or '')
+	end
+	local parts = {}
+	for i, who in ipairs(order) do
+		if i > (limit or 2) then parts[#parts + 1] = '...'; break end
+		parts[#parts + 1] = who .. ': ' .. table.concat(by[who], ', ')
+	end
+	return table.concat(parts, '; ')
+end
+
 local function fmt_qty(n)
 	local s = tostring(n)
 	while true do
@@ -149,7 +167,7 @@ local function mat_line(m, st)
 	local mark = st.ok and (GREEN .. '[OK]') or (RED .. '[--]')
 	local line = ('  %s %s%s  %s%d/%d'):format(mark, WHITE, m.name, st.ok and GREEN or RED, math.min(st.have, 9999), m.qty)
 	if st.have > 0 then line = line .. DIM .. '  (' .. places(st.where) .. ')' end
-	if st.other > 0 then line = line .. BLUE .. '  Other chars: ' .. places(st.other_where, 2) end
+	if st.other > 0 then line = line .. BLUE .. '  Other chars: ' .. places_by_char(st.other_where, 2) end
 	return line
 end
 
@@ -169,7 +187,7 @@ local function lines_next(s)
 		if s.other_tier > 0 then
 			local t = s.tiers[s.other_tier]
 			local o = ctx.others()
-			L[#L + 1] = BLUE .. 'On another character: ' .. t.name .. ' (' .. places(o.where[t.id], 2) .. ')'
+			L[#L + 1] = BLUE .. 'On another character: ' .. t.name .. ' (' .. places_by_char(o.where[t.id], 2) .. ')'
 		end
 		L[#L + 1] = ''
 		L[#L + 1] = DIM .. 'Full path for this slot (' .. #s.tiers .. ' versions):'
@@ -279,6 +297,7 @@ local function build()
 	for c, fam in ipairs(P.FAMILIES) do
 		add('head_' .. fam, PAD + LABEL_W + (c - 1) * (COL_W + GAP), Y_HEAD, COL_W, ROW_H, {color = C.bar, text = ''})
 	end
+	add('selframe', 0, 0, COL_W + 4, CELL_H + 4, {color = C.select, label = false})
 	for r, slot in ipairs(P.SLOTS) do
 		local y = Y_GRID + (r - 1) * (CELL_H + GAP)
 		add('lbl_' .. slot, PAD, y, LABEL_W - GAP, CELL_H, {color = C.window, text = P.SLOT_NAMES[slot], text_dy = 9})
@@ -309,10 +328,10 @@ local function build()
 	end
 
 	add('help', PAD, Y_HELP, W - 2 * PAD, HELP_H, {color = C.help, size = ctx.settings.ui.font_size - 1, text =
-		DIM .. 'Click a job, then a piece. ' .. GREEN .. 'Green' .. DIM .. ' = you hold every item for its next step. ' ..
-		GOLD .. 'Gold' .. DIM .. ' = fully upgraded. Dark = you don\'t have it.\n' ..
-		'Mouse wheel scrolls the box. Drag the title bar to move. Counts cover all your bags and Storage Slips;\n' ..
-		'"findAll" adds your other characters (findAll must be installed and have seen them). ? hides this.'})
+		DIM .. 'Click a job, then a piece. ' .. GREEN .. 'Green' .. DIM .. ' = all items in hand for the next step. ' ..
+		GOLD .. 'Gold' .. DIM .. ' = maxed. Dark = not owned.\n' ..
+		'Counts all your bags and Storage Slips. findAll adds your other characters.\n' ..
+		'Mouse wheel scrolls the text box. Drag the title bar to move the window. ? hides this help.'})
 end
 
 local function cell_text(s)
@@ -346,15 +365,20 @@ render = function()
 	for _, fam in ipairs(P.FAMILIES) do
 		local f = P.family(state.job, fam)
 		local owned = P.summary(state.job, fam, mine, others)
-		local name = f and f.name:gsub(' Armor Set', ''):gsub(' Attire Set', '') or ''
+		local name = f and f.name:gsub(' %+%d$', ''):gsub(' Set$', ''):gsub(' Armor$', ''):gsub(' Attire$', ''):gsub(' Garb$', '') or ''
 		by_id['head_' .. fam].label:text(GOLD .. P.FAMILY_NAMES[fam] .. WHITE .. '  ' .. short(name, 14) ..
 			DIM .. ('  %d/5'):format(owned))
 		for _, slot in ipairs(P.SLOTS) do
 			local w = by_id['cell_' .. fam .. '_' .. slot]
 			local s = P.piece(state.job, fam, slot, mine, others)
 			local col = s.tier == 0 and C.empty or s.maxed and C.maxed or s.ready and C.ready or C.owned
-			if state.fam == fam and state.slot == slot then col = C.focus end
 			set_color(w, col)
+			if state.fam == fam and state.slot == slot then
+				local sf = by_id.selframe
+				sf.x, sf.y = w.x - 2, w.y - 2
+				local ox, oy = origin()
+				sf.box:pos(ox + sf.x, oy + sf.y)
+			end
 			w.label:text(cell_text(s))
 		end
 	end
@@ -366,12 +390,14 @@ render = function()
 	by_id.b_fa.label:text('findAll: ' .. (ctx.settings.use_findall and (GREEN .. 'on') or (DIM .. 'off')))
 
 	local lines = detail_lines()
-	local maxs = math.max(0, #lines - DETAIL_LINES)
+	-- When it doesn't all fit, the last line of the box becomes a scroll hint.
+	local room = #lines > DETAIL_LINES and DETAIL_LINES - 1 or DETAIL_LINES
+	local maxs = math.max(0, #lines - room)
 	if state.scroll > maxs then state.scroll = maxs end
 	local view = {}
-	for i = state.scroll + 1, math.min(#lines, state.scroll + DETAIL_LINES) do view[#view + 1] = lines[i] end
+	for i = state.scroll + 1, math.min(#lines, state.scroll + room) do view[#view + 1] = lines[i] end
 	if maxs > 0 then
-		view[#view] = view[#view] .. DIM .. ('   [%d-%d of %d, scroll for more]'):format(state.scroll + 1, state.scroll + #view, #lines)
+		view[#view + 1] = DIM .. ('[lines %d-%d of %d - scroll the mouse wheel for more]'):format(state.scroll + 1, state.scroll + room, #lines)
 	end
 	detail_text:text(table.concat(view, '\n'))
 
