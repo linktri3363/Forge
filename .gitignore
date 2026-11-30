@@ -1,0 +1,3 @@
+data/settings.xml
+*.json
+__pycache__/
