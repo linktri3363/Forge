@@ -85,4 +85,4 @@ Windower, clicks through the window, and renders every piece of every job.
 
 ## Credits
 
-Forge by Linktri @ Asura. MIT License.
+Forge by Linktri. MIT License.
