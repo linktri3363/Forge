@@ -6,8 +6,7 @@
 -- Click a piece to see its next upgrade: who does it, what it costs, and which materials you
 -- already have (and where they are). Scroll the detail box with the mouse wheel.
 --------------------------------------------------------------------------------------------------
-local texts  = require('texts')
-local images = require('images')
+local ui = require('linkui')   -- shared window toolkit (copy of the LinkUI library)
 local P = require('planner')
 
 local UI = {}
@@ -29,81 +28,54 @@ local Y_HELP = Y_BTNS + ROW_H + GAP
 local HELP_H = 54
 local WRAP = 92
 
-local C = {
-	window = {225, 16, 20, 28},
-	bar    = {255, 34, 42, 60},
-	button = {255, 46, 56, 78},
-	active = {255, 74, 96, 140},
+-- Shared LinkUI colors, plus Forge's own
+local C = ui.palette({
 	empty  = {255, 28, 34, 46},
 	owned  = {255, 44, 66, 104},
 	ready  = {255, 36, 92, 52},
 	maxed  = {255, 96, 78, 30},
-	focus  = {255, 62, 82, 112},
 	select = {255, 255, 215, 120},
 	detail = {235, 22, 27, 38},
-	help   = {230, 26, 32, 44},
-}
+})
 
 local WHITE, DIM, GOLD = '\\cs(235,235,235)', '\\cs(150,160,180)', '\\cs(255,210,110)'
 local GREEN, RED, BLUE = '\\cs(120,230,130)', '\\cs(255,120,110)', '\\cs(140,190,255)'
 
 local ctx            -- {settings, msg, mine(), others(), others_chars(), rescan()}
-local widgets, by_id = {}, {}
 local built = false
 local detail_text
-local state = {open = false, job = 'WAR', fam = 'af', slot = 'head', mode = 'next', scroll = 0, hovered = nil, drag = nil, pressed = false}
+local state = {open = false, job = 'WAR', fam = 'af', slot = 'head', mode = 'next', scroll = 0}
 
 --------------------------------------------------------------------------------------------------
 -- Widgets
 --------------------------------------------------------------------------------------------------
-local function origin() return ctx.settings.ui.pos.x, ctx.settings.ui.pos.y end
-
-local function text_settings(x, y, size)
-	return {
-		pos = {x = x, y = y},
-		bg = {visible = false},
-		flags = {draggable = false},
-		text = {font = ctx.settings.ui.font, size = size or ctx.settings.ui.font_size, red = 235, green = 235, blue = 235,
-			stroke = {width = 1, alpha = 160, red = 0, green = 0, blue = 0}},
-	}
-end
-
-local function add(id, x, y, w, h, opts)
-	opts = opts or {}
-	local ox, oy = origin()
-	local wdg = {id = id, x = x, y = y, w = w, h = h, color = opts.color or C.button, on_click = opts.on_click,
-		text_dy = opts.text_dy, data = opts.data}
-	wdg.box = images.new({pos = {x = ox + x, y = oy + y}, size = {width = w, height = h}, draggable = false,
-		color = {alpha = wdg.color[1], red = wdg.color[2], green = wdg.color[3], blue = wdg.color[4]}, texture = {fit = false}})
-	if opts.label ~= false then
-		wdg.label = texts.new(opts.text or '', text_settings(ox + x + 4, oy + y + (opts.text_dy or 3), opts.size))
-	end
-	widgets[#widgets + 1] = wdg
-	by_id[id] = wdg
-	return wdg
-end
-
-local function set_color(wdg, c)
-	wdg.box:color(c[2], c[3], c[4])
-	wdg.box:alpha(c[1])
-end
-
 local function help_visible() return ctx.settings.ui.show_instructions end
 local function window_h() return help_visible() and (Y_HELP + HELP_H + PAD) or (Y_HELP) end
 
-local function place_widgets()
-	local ox, oy = origin()
-	for _, wdg in ipairs(widgets) do
-		wdg.box:pos(ox + wdg.x, oy + wdg.y)
-		if wdg.label then wdg.label:pos(ox + wdg.x + 4, oy + wdg.y + (wdg.text_dy or 3)) end
-	end
-	if detail_text then detail_text:pos(ox + PAD + 6, oy + Y_DETAIL + 5) end
-end
+local render, wheel
+-- The window: dragging, hover, clicks and the mouse wheel are handled by LinkUI.
+local win = ui.window{
+	pos = function() return ctx.settings.ui.pos end,
+	save = function() ctx.settings:save() end,
+	width = W,
+	height = function() return window_h() end,
+	font = function() return ctx.settings.ui.font, ctx.settings.ui.font_size end,
+	title_h = ROW_H,
+	render = function() render() end,
+	-- Only the job buttons change color under the mouse; skip the full redraw for everything else.
+	redraw_on_hover = function(new, old) return (old and old:match('^job')) or (new and new:match('^job')) end,
+	on_wheel = function(x, y, delta) return wheel(x, y, delta) end,
+}
+local widgets, by_id = win.list, win.by_id
+local function add(id, x, y, w, h, opts) return win:add(id, x, y, w, h, opts) end
+local set_color = ui.set_color
+local function place_widgets() win:place() end
+local function origin() return win:origin() end
 
 --------------------------------------------------------------------------------------------------
 -- Text helpers
 --------------------------------------------------------------------------------------------------
-local function short(s, n) s = s or ''; return #s <= n and s or (s:sub(1, n - 1) .. '~') end
+local short = ui.short
 
 -- Word-wrap one logical line (which may contain \cs() colour codes) into several.
 local function wrap(line, width, indent)
@@ -269,7 +241,6 @@ end
 --------------------------------------------------------------------------------------------------
 -- Build & render
 --------------------------------------------------------------------------------------------------
-local render
 
 local function select_cell(fam, slot)
 	state.fam, state.slot, state.mode, state.scroll = fam, slot, 'next', 0
@@ -309,8 +280,7 @@ local function build()
 	end
 
 	add('detail', PAD, Y_DETAIL, W - 2 * PAD, DETAIL_H, {color = C.detail, label = false})
-	local ox, oy = origin()
-	detail_text = texts.new('', text_settings(ox + PAD + 6, oy + Y_DETAIL + 5))
+	detail_text = win:add_text('detail_text', PAD + 6, Y_DETAIL + 5).label
 
 	local btns = {
 		{'b_next', 'Next step', function() state.mode = 'next'; state.scroll = 0; render() end},
@@ -327,7 +297,7 @@ local function build()
 		add(b[1], PAD + (i - 1) * (bw2 + GAP), Y_BTNS, bw2, ROW_H, {text = b[2], on_click = b[3]})
 	end
 
-	add('help', PAD, Y_HELP, W - 2 * PAD, HELP_H, {color = C.help, size = ctx.settings.ui.font_size - 1, text =
+	add('help', PAD, Y_HELP, W - 2 * PAD, HELP_H, {color = C.help, size = ctx.settings.ui.font_size - 1, visible = help_visible, text =
 		DIM .. 'Click a job, then a piece. ' .. GREEN .. 'Green' .. DIM .. ' = all items in hand for the next step. ' ..
 		GOLD .. 'Gold' .. DIM .. ' = maxed. Dark = not owned.\n' ..
 		'Counts all your bags and Storage Slips. findAll adds your other characters.\n' ..
@@ -359,7 +329,7 @@ render = function()
 
 	for _, job in ipairs(P.jobs()) do
 		local w = by_id['job' .. job]
-		set_color(w, job == state.job and C.active or (state.hovered == w.id and C.focus or C.button))
+		set_color(w, job == state.job and C.active or (win.hovered == w.id and C.focus or C.button))
 	end
 
 	for _, fam in ipairs(P.FAMILIES) do
@@ -374,10 +344,7 @@ render = function()
 			local col = s.tier == 0 and C.empty or s.maxed and C.maxed or s.ready and C.ready or C.owned
 			set_color(w, col)
 			if state.fam == fam and state.slot == slot then
-				local sf = by_id.selframe
-				sf.x, sf.y = w.x - 2, w.y - 2
-				local ox, oy = origin()
-				sf.box:pos(ox + sf.x, oy + sf.y)
+				win:move(by_id.selframe, w.x - 2, w.y - 2)
 			end
 			w.label:text(cell_text(s))
 		end
@@ -401,12 +368,7 @@ render = function()
 	end
 	detail_text:text(table.concat(view, '\n'))
 
-	for _, wdg in ipairs(widgets) do
-		local shown = wdg.id ~= 'help' or help_visible()
-		if shown then wdg.box:show() else wdg.box:hide() end
-		if wdg.label then if shown then wdg.label:show() else wdg.label:hide() end end
-	end
-	detail_text:show()
+	win:apply_visibility()
 end
 
 --------------------------------------------------------------------------------------------------
@@ -417,6 +379,7 @@ function UI.init(c) ctx = c end
 function UI.open(job)
 	build()
 	state.open = true
+	win:open()
 	local p = windower.ffxi.get_player()
 	state.job = job or (p and p.main_job) or state.job
 	state.mode, state.scroll = 'next', 0
@@ -425,11 +388,8 @@ function UI.open(job)
 end
 
 function UI.close()
-	state.open, state.drag = false, nil
-	for _, wdg in ipairs(widgets) do
-		wdg.box:hide(); if wdg.label then wdg.label:hide() end
-	end
-	if detail_text then detail_text:hide() end
+	state.open = false
+	win:close()
 end
 
 function UI.toggle() if state.open then UI.close() else UI.open() end end
@@ -467,78 +427,20 @@ end
 --------------------------------------------------------------------------------------------------
 -- Input
 --------------------------------------------------------------------------------------------------
-local function inside_window(x, y)
-	local ox, oy = origin()
-	return x >= ox and x <= ox + W and y >= oy and y <= oy + window_h()
-end
-
-local function widget_at(x, y)
-	local ox, oy = origin()
-	for k = #widgets, 1, -1 do
-		local wdg = widgets[k]
-		if wdg.on_click and (wdg.id ~= 'help' or help_visible()) and x >= ox + wdg.x and x <= ox + wdg.x + wdg.w
-			and y >= oy + wdg.y and y <= oy + wdg.y + wdg.h then
-			return wdg
-		end
+-- The wheel scrolls the detail box
+wheel = function(x, y, delta)
+	local _, oy = origin()
+	if y >= oy + Y_DETAIL and y < oy + Y_DETAIL + DETAIL_H then
+		state.scroll = math.max(0, state.scroll + (delta > 0 and -3 or 3))
+		render()
+		return true
 	end
-	return nil
+	return false
 end
 
 function UI.mouse(kind, x, y, delta)
 	if not state.open then return false end
-
-	if kind == 0 then   -- move
-		if state.drag then
-			ctx.settings.ui.pos.x, ctx.settings.ui.pos.y = x - state.drag.dx, y - state.drag.dy
-			place_widgets()
-			return true
-		end
-		local w = inside_window(x, y) and widget_at(x, y)
-		local id = w and w.id or nil
-		if id ~= state.hovered then
-			local old = state.hovered
-			state.hovered = id
-			if (old and old:match('^job')) or (id and id:match('^job')) then render() end
-		end
-		return false
-	end
-
-	if kind == 1 then   -- left down
-		if not inside_window(x, y) then return false end
-		state.pressed = true
-		local ox, oy = origin()
-		if y <= oy + ROW_H and not widget_at(x, y) then
-			state.drag = {dx = x - ox, dy = y - oy}
-		end
-		return true
-	end
-
-	if kind == 2 then   -- left up
-		if not state.pressed then return false end
-		state.pressed = false
-		if state.drag then
-			state.drag = nil
-			ctx.settings:save()
-			return true
-		end
-		local w = widget_at(x, y)
-		if w then w.on_click() end
-		return true
-	end
-
-	if kind == 4 or kind == 5 then   -- right down / up: swallow inside the window
-		return inside_window(x, y)
-	end
-
-	if kind == 10 then   -- wheel
-		local ox, oy = origin()
-		if inside_window(x, y) and y >= oy + Y_DETAIL and y < oy + Y_DETAIL + DETAIL_H then
-			state.scroll = math.max(0, state.scroll + (delta > 0 and -3 or 3))
-			render()
-			return true
-		end
-	end
-	return false
+	return win:mouse(kind, x, y, delta)
 end
 
 return UI

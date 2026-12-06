@@ -79,6 +79,9 @@ To rebuild `data/upgrades.lua` after a game update:
    It checks every item name against Windower's item list and lists any it can't match.
 
 ## Tests
+`linkui.lua` is a copy of the shared LinkUI window toolkit (also used by MacroBuilder, bluGuide and AutoControl).
+Its version is at the top of the file.
+
 
 `python3 tests/run.py tests/test_forge.lua` (needs `pip install lupa`) loads Forge with a fake
 Windower, clicks through the window, and renders every piece of every job.
